@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=380">
+  <title>KeyTab</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <div class="header">
+      <span class="logo">KeyTab</span>
+      <span class="subtitle">Keyboard Shortcuts</span>
+    </div>
+
+    <div id="shortcut-list" class="shortcut-list"></div>
+
+    <div class="footer">
+      Works on all web pages. For chrome:// pages, use
+      <a href="#" id="link-global">global shortcuts</a>.
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="../lib/actions.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
